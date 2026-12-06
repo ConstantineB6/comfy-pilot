@@ -115,7 +115,7 @@ function createFloatingWindow() {
             border: 1px solid #333;
             border-radius: 8px;
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
-            z-index: 10000;
+            z-index: 1500;
             color: #e0e0e0;
             will-change: transform, left, top;
             contain: layout style;
